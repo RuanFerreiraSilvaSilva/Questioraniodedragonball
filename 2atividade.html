@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questionário Dragon Ball</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <style>
+        body {
+            background-color: #fffb00; 
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        .quiz-container {
+            max-width: 500px;
+            margin: 50px auto;
+            padding: 30px;
+            background-color: #fff3e0;
+            border-radius: 12px;
+            box-shadow: 0 0 25px rgba(0, 0, 0, 0.4);
+        }
+
+        .quiz-cabeca {
+            text-align: center;
+            margin-bottom: 25px;
+            color: #e60000;
+            font-weight: 700;
+        }
+
+        .btn-custom {
+            background-color: #00eeff;
+            border: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn-custom:hover {
+            background-color: #e68900;
+        }
+
+        @media(max-width:600px){
+            body {
+                background-color: #ff5722;
+            }
+            .quiz-header {
+                background-color: rgba(24, 120, 0, 0.6);
+                padding: 10px;
+                border-radius: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="quiz-container">
+            <h2 class="quiz-cabeca"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO4HUPX4Fn4Gr_vkzZnIAdzyQ9ub8qN6PaYQ&s" alt="logo de Dragon Ball" style="width:80px; vertical-align:middle; margin-right:8px;">Questionário Dragon Ball</h2>
+
+            <form id="quizForm">
+                <div class="mb-3">
+                    <label class="form-label">1. Qual é o nome do pai do Goku?</label>
+                    <select class="form-select" required>
+                        <option value="">Selecione</option>
+                        <option>Bardock</option>
+                        <option>Vegeta</option>
+                        <option>Raditz</option>
+                        <option>Rei Vegeta</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">2. Qual transformação vem depois do Super Saiyajin 2?</label>
+                    <select class="form-select" required>
+                        <option value="">Selecione...</option>
+                        <option>Super Saiyajin 3</option>
+                        <option>Super Saiyajin Deus</option>
+                        <option>Super Saiyajin Blue</option>
+                        <option>Ultra Instinto</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label class="form-label">3. Qual é o ataque mais famoso do Goku?</label>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="ataque" id="kame" required>
+                        <label class="form-check-label" for="kame">Kamehameha</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="ataque" id="finalFlash">
+                        <label class="form-check-label" for="finalFlash">Final Flash</label>
+                    </div>
+                    <div class="form-check">
+                        <input class="form-check-input" type="radio" name="ataque" id="makankosappo">
+                        <label class="form-check-label" for="makankosappo">Makankōsappō</label>
+                    </div>
+                </div>
+                <div class="mb-3">
+                    <label for="personagem" class="form-label">4. Quem é seu personagem favorito?</label>
+                    <input type="text" class="form-control" id="personagem" placeholder="Ex: Vegeta, Gohan, Trunks..." required>
+                </div>
+                <button type="submit" class="btn btn-custom w-100 mt-3">Enviar Respostas</button>
+            </form>
+        </div>
+    </div>
+</body>
+</html>
